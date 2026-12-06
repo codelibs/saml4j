@@ -2,7 +2,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>org.codelibs</groupId>
 	<artifactId>saml4j</artifactId>
-	<version>0.1.0</version>
+	<version>0.1.1-SNAPSHOT</version>
 	<packaging>jar</packaging>
 	<name>SAML 2.0 Service Provider library</name>
 	<description>SAML 2.0 Service Provider library for Java</description>
@@ -31,7 +31,7 @@
 		<connection>scm:git:git@github.com:codelibs/saml4j.git</connection>
 		<developerConnection>scm:git:git@github.com:codelibs/saml4j.git</developerConnection>
 		<url>git@github.com:codelibs/saml4j.git</url>
-		<tag>saml4j-0.1.0</tag>
+		<tag>HEAD</tag>
 	</scm>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
